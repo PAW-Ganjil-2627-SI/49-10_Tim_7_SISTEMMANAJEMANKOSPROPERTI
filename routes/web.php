@@ -89,3 +89,7 @@ Route::middleware('auth')->group(function () {
         Route::delete('/asets/{aset}', [AsetController::class, 'destroy'])->name('asets.destroy');
     });
 });
+// Endpoint API data kamar (tanpa login)
+Route::get('/api/kamars', function () {
+    return \App\Models\Kamar::all();
+});
