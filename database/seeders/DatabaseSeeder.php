@@ -108,6 +108,45 @@ class DatabaseSeeder extends Seeder
                 'nomor_kamar'   => 'A-101',
                 'tanggal_sewa'  => '2026-01-15',
             ]);
+            Penghuni::create([
+                'nik'           => '3201011505020002',
+                'nama_lengkap'  => 'Rizky Ramadhan',
+                'jenis_kelamin' => 'Laki-laki',
+                'tanggal_lahir' => '2002-05-15',
+                'pekerjaan'     => 'Mahasiswa',
+                'no_hp'         => '081234561122',
+                'nama_darurat'  => 'Ibu Ramadhan',
+                'hp_darurat'    => '081299887766',
+                'alamat'        => 'Jl. Soekarno Hatta No. 12, Bandung',
+                'nomor_kamar'   => 'A-102',
+                'tanggal_sewa'  => '2026-02-01',
+            ]);
+            Penghuni::create([
+                'nik'           => '3273014408000003',
+                'nama_lengkap'  => 'Siti Nurhaliza',
+                'jenis_kelamin' => 'Perempuan',
+                'tanggal_lahir' => '2000-08-04',
+                'pekerjaan'     => 'Karyawan Swasta',
+                'no_hp'         => '081345672233',
+                'nama_darurat'  => 'Bapak Haliza',
+                'hp_darurat'    => '081311223344',
+                'alamat'        => 'Jl. Buah Batu No. 88, Bandung',
+                'nomor_kamar'   => 'B-201',
+                'tanggal_sewa'  => '2026-03-10',
+            ]);
+            Penghuni::create([
+                'nik'           => '3275021211010004',
+                'nama_lengkap'  => 'Andi Wijaya',
+                'jenis_kelamin' => 'Laki-laki',
+                'tanggal_lahir' => '2001-11-12',
+                'pekerjaan'     => 'Freelancer',
+                'no_hp'         => '081567893344',
+                'nama_darurat'  => 'Ibu Wijaya',
+                'hp_darurat'    => '081544332211',
+                'alamat'        => 'Jl. Ahmad Yani No. 21, Bekasi',
+                'nomor_kamar'   => 'B-202',
+                'tanggal_sewa'  => '2026-04-05',
+            ]);
         }
     }
 }
