@@ -50,6 +50,24 @@ class DatabaseSeeder extends Seeder
                 'status'        => 'Tersedia',
                 'keterangan'    => 'Lantai 1 menghadap taman',
             ]);
+            Kamar::create([
+                'nomor_kamar'   => 'B-201',
+                'nama_penghuni' => 'Siti Nurhaliza',
+                'tipe_kamar'    => 'VIP',
+                'harga'         => 2000000,
+                'fasilitas'     => 'AC, Kamar Mandi Dalam, Water Heater, TV, WiFi',
+                'status'        => 'Terisi',
+                'keterangan'    => 'Lantai 2 dengan balkon',
+            ]);
+            Kamar::create([
+                'nomor_kamar'   => 'B-202',
+                'nama_penghuni' => null,
+                'tipe_kamar'    => 'Deluxe',
+                'harga'         => 1500000,
+                'fasilitas'     => 'AC, Kamar Mandi Dalam, Kasur Queen, Meja Belajar',
+                'status'        => 'Tersedia',
+                'keterangan'    => 'Lantai 2 dekat dapur bersama',
+            ]);
         }
 
         // 3. Data Dummy Staff (Case C)
