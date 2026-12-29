@@ -53,23 +53,18 @@ class DatabaseSeeder extends Seeder
         }
 
         // 3. Data Dummy Staff (Case C)
-        if (Staff::count() === 0) {
-            Staff::create([
-                'nama'    => 'Siti Rahmawati',
-                'kontak'  => '081234567890',
-                'area'    => 'Lantai 1',
-                'shift'   => 'Pagi',
-                'tugas'   => ['Sapu & Pel', 'Bersihkan Kamar Mandi', 'Buang Sampah'],
-                'status'  => 'Aktif',
-            ]);
-            Staff::create([
-                'nama'    => 'Agus Prasetyo',
-                'kontak'  => '081298765432',
-                'area'    => 'Area Umum & Parkir',
-                'shift'   => 'Siang',
-                'tugas'   => ['Sapu & Pel', 'Buang Sampah'],
-                'status'  => 'Aktif',
-            ]);
+        if (\App\Models\Staff::count() === 0) {
+            $dataStaff = [
+                ['Siti Rahmawati', '081234567890', 'Lantai 1', 'Pagi', ['Sapu & Pel', 'Bersihkan Kamar Mandi', 'Buang Sampah'], 'Aktif'],
+                ['Agus Prasetyo', '081298765432', 'Area Umum & Parkir', 'Siang', ['Sapu & Pel', 'Buang Sampah'], 'Aktif'],
+                ['Dewi Lestari', '081234567803', 'Lantai 2', 'Malam', ['Ganti Sprei'], 'Cuti'],
+                ['Budi Hartono', '081234567804', 'Lantai 3', 'Pagi', ['Sapu & Pel', 'Ganti Sprei'], 'Aktif'],
+                ['Rina Marlina', '081234567805', 'Dapur Bersama', 'Siang', ['Buang Sampah'], 'Nonaktif'],
+            ];
+
+            foreach ($dataStaff as [$nama, $kontak, $area, $shift, $tugas, $status]) {
+                \App\Models\Staff::create(compact('nama', 'kontak', 'area', 'shift', 'tugas', 'status'));
+            }
         }
 
         // 4. Data Dummy Aset (Case D)
